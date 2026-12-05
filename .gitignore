@@ -1,0 +1,13 @@
+logs/
+build/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+*.wasm
